@@ -1,0 +1,6 @@
+{
+  "name": "QA Agents",
+  "description": "AI-powered QA Testing Agents that explore, test, validate and report issues across web applications and APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
